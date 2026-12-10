@@ -6,35 +6,53 @@
       "price": 999999.0,
       "in_stock": true
     },
+    "69274377": {
+      "title": "【APP兌換】購買票券_戰鬥陀螺 CX-00 龍神勇氣G4-70I",
+      "url": "https://shop.funbox.com.tw/products/bbpr07739",
+      "price": 999999.0,
+      "in_stock": false
+    },
+    "69274376": {
+      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 CX-00 雄鹿戰角B2-60D 金屬塗裝：橘",
+      "url": "https://shop.funbox.com.tw/products/bbpr07736",
+      "price": 999999.0,
+      "in_stock": false
+    },
+    "69274375": {
+      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 CX-00 海怪扭擺S3-70O 金屬塗裝：藍",
+      "url": "https://shop.funbox.com.tw/products/bbpr07733",
+      "price": 999999.0,
+      "in_stock": false
+    },
+    "69274374": {
+      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 CX-00 黃蜂要塞R7-60T 金屬塗裝：黃",
+      "url": "https://shop.funbox.com.tw/products/bbpr07730",
+      "price": 999999.0,
+      "in_stock": false
+    },
+    "68740299": {
+      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 UX-00 天蠍長矛0-70Z 品紅",
+      "url": "https://shop.funbox.com.tw/products/bbpr08055",
+      "price": 999999.0,
+      "in_stock": false
+    },
+    "67587462": {
+      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 BX-00 限定軸心組 白銀版",
+      "url": "https://shop.funbox.com.tw/products/bbpr08919",
+      "price": 999999.0,
+      "in_stock": false
+    },
     "66047423": {
       "title": "BEYBLADE X 戰鬥陀螺 CX-16 極限衝擊對戰組C",
       "url": "https://shop.funbox.com.tw/products/bb09728",
       "price": 1995.0,
       "in_stock": true
     },
-    "66047421": {
-      "title": "BEYBLADE X 戰鬥陀螺 CX-14 騎士堡壘",
-      "url": "https://shop.funbox.com.tw/products/bb09726",
-      "price": 495.0,
-      "in_stock": false
-    },
-    "66047419": {
-      "title": "BEYBLADE X 戰鬥陀螺 CX-13 龍王閃擊",
-      "url": "https://shop.funbox.com.tw/products/bb09725",
-      "price": 495.0,
-      "in_stock": false
-    },
     "50951590": {
       "title": "BEYBLADE X 戰鬥陀螺 BX-37 雙重極限衝擊戰鬥盤 豪華組",
       "url": "https://shop.funbox.com.tw/products/bb93948",
       "price": 2750.0,
       "in_stock": true
-    },
-    "50617607": {
-      "title": "BEYBLADE X 戰鬥陀螺 UX-09 武士星劍 豪華組",
-      "url": "https://shop.funbox.com.tw/products/bb93953",
-      "price": 650.0,
-      "in_stock": false
     }
   },
   "eslite": {}
